@@ -1,0 +1,26 @@
+name: Star Lake contributions
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 1 * * *'
+  push:
+    paths:
+      - '.github/workflows/snake.yml'
+      - '.github/snake.py'
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/snake.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/snake.svg
+          git diff --cached --quiet || git commit -m 'Refresh contribution trail'
+          git push

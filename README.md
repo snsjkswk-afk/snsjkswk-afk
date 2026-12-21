@@ -4,13 +4,13 @@
 
 我做 **AI 数据应用**和**浏览器里的实时 3D 交互**。最近，我在改进电商问数助手的断线处理，也在做支持玩家中途加入的多人联机游戏。
 
-## 电商问数 · 自然语言数据分析助手
+## [电商问数 · 自然语言数据分析助手](https://github.com/snsjkswk-afk/shopkeeper-agent)
 
 > 2025 年第一季度，华东地区销售额最高的 5 个商品是哪些？
 
 用户在页面上提问，系统检索商品、地区和销售额相关的字段与指标，生成并执行 SQL。页面随查询进度更新，最后用表格展示结果。
 
-我基于 [开源项目 shopkeeper-agent](https://github.com/didilili/shopkeeper-agent) 做了二次开发，主要改动集中在**模型接入和问数体验**。
+我基于 [上游项目 didilili/shopkeeper-agent](https://github.com/didilili/shopkeeper-agent) 做了二次开发，主要改动集中在**模型接入和问数体验**。
 
 - **接入百炼千问**，优化问数首页。点击销售、商品或会员分析示例即可填入问题，修改后再提交。
 - **修复流式响应解析**，兼容两种换行格式，避免把查询进度和最终结果误读成同一条消息。
@@ -18,7 +18,7 @@
 
 `Python` · `LangGraph` · `FastAPI` · `MySQL` · `React` · `TypeScript` · `SSE`
 
-我的改版源码保存在私有仓库，上面的链接指向开源原作。
+[查看项目源码](https://github.com/snsjkswk-afk/shopkeeper-agent) · [我的改动](https://github.com/snsjkswk-afk/shopkeeper-agent#我的改动) · [本地运行](https://github.com/snsjkswk-afk/shopkeeper-agent#首次运行)
 
 ## 公开作品
 

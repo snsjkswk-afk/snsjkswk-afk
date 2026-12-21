@@ -28,7 +28,7 @@
 | [实时 3D 作品集](https://github.com/snsjkswk-afk/ai-webgl-gallery) | 用 WebGL 2、Three.js 和 WebGPU 实现雨夜赛车、星湖、水岸漫游与果冻材质实验。 | [作品预览与运行方法](https://github.com/snsjkswk-afk/ai-webgl-gallery#readme) |
 | 学生信息管理系统 | Spring Boot、MyBatis 和 MySQL 处理鉴权、分页查询与操作日志，Vue 3 和 ECharts 展示班级、学生与统计数据。 | [后端接口](https://github.com/snsjkswk-afk/java-web-ai-test-back#readme) · [前端页面](https://github.com/snsjkswk-afk/java-web-ai-test-fronttt#readme) |
 
-<details>
+<details open>
 <summary>查看贡献动画</summary>
 
 <img width="100%" src="./assets/snake.svg" alt="像素蛇沿 GitHub 贡献格移动" />
